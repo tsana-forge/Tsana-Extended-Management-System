@@ -5,8 +5,8 @@
 # =============================================================================
 
 # Steam credentials
-steam_user: "hasq2026"
-steam_pass: "SolentSiteContact1!"
+steam_user: "example"
+steam_pass: "example!"
 
 # Server paths (~ expands to home directory)
 server_base_dir: "~"
